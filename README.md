@@ -166,7 +166,7 @@ Make sure you have the following installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/EmmanuelDania-Dev/lessonlens.git
+git clone https://github.com/dania-emmanuel/lessonlens.git
 ```
 
 Navigate into the project directory:
@@ -573,7 +573,7 @@ Potential improvements for future versions include:
 
 Backend Developer | Python Developer
 
-GitHub: [EmmanuelDania-Dev](https://github.com/EmmanuelDania-Dev)
+GitHub: [dania-emmanuel](https://github.com/dania-emmanuel)
 
 
 ## Project Presentation
